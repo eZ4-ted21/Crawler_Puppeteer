@@ -1,0 +1,3 @@
+#ignore unnecessary modules
+.vscode/
+node_modules/
